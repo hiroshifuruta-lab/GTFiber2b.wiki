@@ -4,4 +4,4 @@ Following features were added to original impressonator/GTFiber2:
 * Save parameter settings
 * Load parameter settings
 * Export analyzed results
-* Detect Deploy mode / Matlab Apps mode, resulting in avoiding to type "addpath(genpath(pwd));" before typing GTFiber2 to start program.
+* Detect Deploy mode / Matlab Apps mode, resulting in avoiding to type "addpath(genpath(pwd));" before typing GTFiber2 to start program in Apps mode.
